@@ -68566,7 +68566,7 @@ Project {
               children[1] {
                 IconBox {
                   name string{"IconBox"}
-                  geometry rectangle{0 92 1920 864}
+                  geometry rectangle{0 108 1920 864}
                   inner_pad_left digit{120}
                   inner_pad_right digit{120}
                   x_alignment digit{0.5}
@@ -68681,6 +68681,7 @@ Project {
             }
             ListBox {
               name string{"Indicator"}
+			  visible digit{0}
               geometry rectangle{150 938 1620 40}
               clip digit{0}
               x_alignment digit{0.5}
@@ -70259,6 +70260,7 @@ Project {
                     TextFace {
                       name string{"title_end"}
                       geometry rectangle{23 226 238 134.66}
+					  visible digit{0}
                       text_color RGBA{200 200 200 255}
                       font string{"IwataSet_4"}
                       multiline digit{1}
@@ -70366,6 +70368,7 @@ Project {
                     }
                     Composite {
                       name string{"StartTime"}
+					  visible digit{0}
                       packable digit{1}
                       geometry rectangle{14 670 260 66}
                       children[2] {
@@ -70397,6 +70400,7 @@ Project {
                     }
                     ColorFace {
                       name string{"breakline"}
+					  visible digit{0}
                       geometry rectangle{12 746 260 2.12}
                       opacity digit{0.5}
                       color[1] {
@@ -70405,6 +70409,7 @@ Project {
                     }
                     Composite {
                       name string{"EndTime"}
+					  visible digit{0}
                       packable digit{1}
                       geometry rectangle{12 758 260 32}
                       children[2] {
@@ -70842,7 +70847,7 @@ Project {
                       name string{"Results"}
                       pack_expand_x digit{1}
                       pack_shrink_x digit{1}
-                      geometry rectangle{22 622 240 40}
+                      geometry rectangle{22 682 240 40}
                       clip digit{0}
                       children[6] {
                         Composite {
