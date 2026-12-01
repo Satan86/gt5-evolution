@@ -129,7 +129,7 @@ module UserProfile
 
     function Initialize(instance)
     {
-        instance.cash = 1000000 / 100; // Starting money
+        instance.cash = 1500000 / 100; // Starting money
         instance.gameday = 1;
         instance.can_watch_ending = false;
         instance.quicktune_available = false;
