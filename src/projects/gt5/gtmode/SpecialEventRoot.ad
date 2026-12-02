@@ -116,8 +116,8 @@ module ROOT
 	function getLicenseNameForLevel(need_level)
 	{
 		var licenses = [
-			5:  "B",
-			10: "A",
+			5:  "National B",
+			10: "National A",
 			15: "International C",
 			20: "International B",
 			25: "International A",
