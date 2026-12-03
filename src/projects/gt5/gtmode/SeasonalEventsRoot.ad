@@ -223,7 +223,6 @@ module ROOT
 
         return context.translate(PROJECT, "CourseName", info.name) + 
             (info["is_reverse"] ? " / " + CourseData::getDirectionText(context, PROJECT, course_code) : "") + 
-            (info["rain_situation"] ? " / " + context.translate(PROJECT, "CourseData", "track_change_weather") : "") + 
             (info["night_situation"] ? " / " + context.translate(PROJECT, "CourseData", "track_change_time") : "");
     }
 
