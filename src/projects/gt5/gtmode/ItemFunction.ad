@@ -201,6 +201,7 @@ function getCarByCarTicket(item)
         cp = main::gtengine::MCarParameter(car_code);
         cp.color = color;
         cp.setNewCar();
+		cp.engine_life = 0.0;
     }
     else
     {
@@ -220,6 +221,7 @@ function getCarByCarTicket(item)
             cp = main::gtengine::MCarParameter(car_code);
             cp.color = color;
             cp.setNewCar();
+			cp.engine_life = 0.0;
         }
         else
         {

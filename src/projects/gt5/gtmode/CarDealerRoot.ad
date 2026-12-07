@@ -182,6 +182,7 @@ module ROOT
                     var cp = main::gtengine::MCarParameter(car_code);
                     cp.color = car_color;
                     cp.setNewCar();
+					cp.engine_life = 0.0;
 
                     var garage_id = garage.addCar(cp);
 
