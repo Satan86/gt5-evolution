@@ -392,6 +392,11 @@ module ROOT
     {
         var chassis_info = cp.getSettingInfoChassis();
         var manual_root = PlaceHolder::HBox["Aero"].Body::Category::Manual::PlaceHolder;
+		var front_aero = cp.getParts(gtengine::CarPartsType::AERO1);
+		
+		if (front_aero > 0) 
+			setupSlider2(context, manual_root.DownForce::sliderF, 0, 20, cp.FrontCl);
+		else
         setupSlider2(context, manual_root.DownForce::sliderF, chassis_info.clMINF, chassis_info.clMAXF, cp.FrontCl);
 
         var minR = chassis_info.clMINR;

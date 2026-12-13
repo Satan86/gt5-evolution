@@ -882,7 +882,7 @@ module ROOT
                 ROOT.cp.beginSetting();
                 
                 var chassis_info = ROOT.cp.getSettingInfoChassis();
-                if (chassis_info.clMINF != chassis_info.clMAXF || chassis_info.clMINR != chassis_info.clMAXR)
+                if (chassis_info.clMINF != chassis_info.clMAXF || chassis_info.clMINR != chassis_info.clMAXR || ROOT.cp.getParts(gtengine::CarPartsType::AERO1) > 0)
                     result = true;
 
                 if (!result)

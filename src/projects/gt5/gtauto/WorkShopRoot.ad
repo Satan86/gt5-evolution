@@ -1234,6 +1234,14 @@ module ROOT
         {
             |var parts_type_index, var parts_index| = parts;
             ROOT::sRidingCar.setParts(parts_type_index, parts_index);
+		
+			if (parts_type_index == gtengine::CarPartsType::AERO1)
+			{
+				if (parts_index > 0)
+					ROOT::sRidingCar.FrontCl = 10;
+				else
+					ROOT::sRidingCar.FrontCl = 0;
+			}
         }
 
         ROOT::sRidingCar.endPartsInfo();
@@ -2332,6 +2340,14 @@ module ROOT::PP_PS_Change
             {
                 |var parts_type_index, var parts_index| = parts;
                 cp.setParts(parts_type_index, parts_index);
+				
+				if (parts_type_index == gtengine::CarPartsType::AERO1)
+				{
+					if (parts_index > 0)
+						cp.FrontCl = 10;
+					else
+						cp.FrontCl = 0;
+				}
             }
 
             cp.endPartsInfo();
